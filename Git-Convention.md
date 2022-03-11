@@ -55,8 +55,7 @@ footer (optional)
 ## Branch Structure
 
 ---
-
-![image](https://user-images.githubusercontent.com/22341312/157868319-3bcc4257-ae35-46a8-a72e-6a7f32806045.png)
+<img src="https://user-images.githubusercontent.com/22341312/157868319-3bcc4257-ae35-46a8-a72e-6a7f32806045.png" width=500 height=500/>
 
 - Master  : 제품으로 출시가능한 브랜치
 - Hotfix    : 버그 수정 브랜치
