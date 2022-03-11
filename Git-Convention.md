@@ -14,21 +14,16 @@ footer (optional)
 
 ## Commit Type
 
----
+| commit message |     설명        |
+| ---------------| ---------------|
+| feat:           | 새로운 기능 추가 |
+| style:          | 코드 스타일 or 포맷 변경 |
+| refactor:       | 코드 리팩토링 |
+| fix:            | 버그 수정 | 
+| docs:           | 문서 수정 |
+| test:           | 테스트 코드 수정 |
+| chore:          | package, build 수정 | 
 
-**feat**: 새로운 기능을 추가할 경우
-
-**fix**: 버그를 고친 경우
-
-**docs**: 문서 수정한 경우
-
-**style**: 코드 포맷 변경, 세미 콜론 누락, 코드 수정이 없는 경우
-
-**refactor**: 프로덕션 코드 리팩터링
-
-**test**: 테스트 추가, 테스트 리팩터링 (프로덕션 코드 변경 없음)
-
-**chore**: 빌드 테스크 업데이트, 패키지 매니저 설정할 경우 (프로덕션 코드 변경 없음)
 
 ## Subject
 
@@ -60,8 +55,6 @@ footer (optional)
 ## Branch Structure
 
 ---
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bf6446c9-26e9-4a43-aa25-2df7b84ff235/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bf6446c9-26e9-4a43-aa25-2df7b84ff235/Untitled.png)
 
 - Master  : 제품으로 출시가능한 브랜치
 - Hotfix    : 버그 수정 브랜치
