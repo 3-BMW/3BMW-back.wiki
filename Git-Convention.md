@@ -56,6 +56,8 @@ footer (optional)
 
 ---
 
+![image](https://user-images.githubusercontent.com/22341312/157868319-3bcc4257-ae35-46a8-a72e-6a7f32806045.png)
+
 - Master  : 제품으로 출시가능한 브랜치
 - Hotfix    : 버그 수정 브랜치
 - Release : 배포/출시 전용 브랜치
