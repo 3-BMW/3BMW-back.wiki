@@ -5,7 +5,7 @@
 ---
 
 ```
-type: subject
+[#{issue number}] type: subject
 
 body
 
